@@ -1,0 +1,38 @@
+/* Custom styles for my professional site */
+:root {
+  --bs-primary: #1b365d;
+  --bs-primary-rgb: 27, 54, 93;
+  --bs-secondary: #0f172a;
+  --bs-secondary-rgb: 15, 23, 42;
+}
+
+.bg-primary {
+  background-color: #1b365d !important;
+}
+
+.bg-secondary {
+  background-color: #0f172a !important;
+}
+
+.btn-primary {
+  background-color: #1b365d;
+  border-color: #1b365d;
+}
+
+.btn-primary:hover {
+  background-color: #132744;
+  border-color: #132744;
+}
+
+.portfolio .portfolio-item .portfolio-item-caption {
+  background-color: rgba(27, 54, 93, 0.9);
+}
+
+.resume-card {
+  background: #ffffff;
+  border-left: 4px solid #1b365d;
+  padding: 1.5rem;
+  border-radius: 0.375rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  margin-bottom: 1.25rem;
+}

@@ -1,0 +1,130 @@
+CSS
+/* From-Scratch Stylesheet for Gaming Hobby Page */
+
+body {
+    background-color: #0b1120;       /* Custom dark slate background */
+    color: #e2e8f0;                  /* High-contrast light text */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Div #1: Navigation Bar */
+.nav-bar {
+    background-color: #1e293b;
+    padding: 15px 25px;
+    border-bottom: 3px solid #38bdf8;
+    text-align: center;
+}
+
+.nav-bar a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 18px;
+    font-size: 1rem;
+}
+
+.nav-bar a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Div #2: Hero Header Banner */
+.header-box {
+    background: linear-gradient(135deg, #1e3a8a, #0f172a);
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 1px solid #334155;
+}
+
+.header-box h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.3rem;
+    letter-spacing: 0.5px;
+}
+
+.header-box p {
+    color: #cbd5e1;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Divs #3 & #4: Main Content Cards */
+.content-card {
+    background-color: #1e293b;
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 30px 35px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.content-card h2 {
+    color: #38bdf8;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+.hero-img {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+    border: 2px solid #38bdf8;
+}
+
+ol > li {
+    margin-bottom: 14px;
+    color: #f8fafc;
+}
+
+ul > li {
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.anchor-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #38bdf8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.anchor-link:hover {
+    text-decoration: underline;
+}
+.content-card p {
+    color: #ffffff;
+}
+.tableauPlaceholder {
+    margin: 20px auto !important;
+    max-width: 100%;
+    overflow-x: auto;
+}
